@@ -1,0 +1,11 @@
+node_modules/
+dist/
+src-tauri/target/
+*.db
+*.db-wal
+*.db-shm
+resources/models/*.gguf
+training/output/
+training/data/*.local.*
+.DS_Store
+Thumbs.db
